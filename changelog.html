@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="Stay up to date with VELORA release notes, development progress, new features, and planned improvements.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="VELORA">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VELORA Changelog | Updates">
+  <meta property="og:description" content="Follow VELORA's development, release notes, and upcoming improvements.">
+  <meta property="og:site_name" content="VELORA">
+
+  <title>Changelog & Updates | VELORA</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  
+ <style>
+    .updates {
+      max-width: 750px;
+      margin: auto;
+      padding: 20px 24px 100px;
+    }
+
+.update-card {
+  background: linear-gradient(145deg, #111e32, #0b1422);
+  border: 1px solid #25436b;
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 22px;
+  box-shadow: 0 12px 35px rgba(0, 65, 160, 0.08);
+  transition: .25s ease;
+}
+
+.update-card:hover {
+  transform: translateY(-4px);
+  border-color: #1769e8;
+  box-shadow: 0 12px 35px rgba(23, 105, 232, 0.14);
+}
+    
+  .version {
+  color: #76adff;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: .5px;
+}  
+
+    .update-date {
+      color: #637189;
+      font-size: 12px;
+      margin-top: 7px;
+    }
+
+    .update-card h3 {
+      margin-top: 22px;
+      margin-bottom: 12px;
+      font-size: 14px;
+    }
+
+    .update-card ul {
+      padding-left: 20px;
+      color: #8492a9;
+      font-size: 13px;
+      line-height: 2;
+    }
+
+.status {
+  display: inline-block;
+  padding: 7px 13px;
+  background: rgba(23, 105, 232, 0.13);
+  border: 1px solid rgba(23, 105, 232, 0.25);
+  color: #76adff;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-top: 15px;
+}
+  .update-card {
+  animation: updateEnter .7s ease-out both;
+}
+
+.update-card:nth-child(2) {
+  animation-delay: .15s;
+}
+
+@keyframes updateEnter {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+   </styl>
+</head>
+
+<body>
+
+  <div class="glow"></div>
+
+<nav id="site-nav"></nav>
+
+  <main>
+
+    <section class="hero" style="min-height:48vh;">
+      <div class="tag">RELEASE NOTES</div>
+      <h1 style="font-size:clamp(40px,8vw,68px);">
+        CHANGELOG
+      </h1>
+      <p class="subtitle">
+        Every update brings something new.
+      </p>
+      <p class="description">
+        Follow the development of VELORA
+        and discover what's changing.
+      </p>
+    </section>
+
+    <section class="updates">
+
+      <div class="update-card">
+        <div class="version">Version 1.0.0</div>
+        <div class="update-date">Initial Release · In Development</div>
+        <span class="status">DEVELOPMENT</span>
+
+        <h3>What's included</h3>
+        <ul>
+          <li>Modern messaging interface</li>
+          <li>Email-based account system</li>
+          <li>VELORA ID identity concept</li>
+          <li>User profile system</li>
+          <li>Initial Android application</li>
+        </ul>
+      </div>
+
+      <div class="update-card">
+        <div class="version">Future Updates</div>
+        <div class="update-date">Coming in future versions</div>
+        <span class="status">PLANNED</span>
+
+        <h3>What's coming</h3>
+        <ul>
+          <li>Voice calling</li>
+          <li>Advanced profile privacy</li>
+          <li>Custom contact names</li>
+          <li>More personalization options</li>
+          <li>Improved messaging experience</li>
+        </ul>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 VELORA. All rights reserved.
+    <br><br>
+    CONNECT WITHOUT LIMITS.
+  </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>
